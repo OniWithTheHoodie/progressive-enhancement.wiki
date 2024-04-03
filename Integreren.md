@@ -1,1 +1,1 @@
-de site is gepubliceerd met github pages:
+de site is gepubliceerd met github pages: https://oniwiththehoodie.github.io/progressive-enhancement/
